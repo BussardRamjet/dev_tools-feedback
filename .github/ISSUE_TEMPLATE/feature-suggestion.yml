@@ -1,0 +1,35 @@
+name: Feature Suggestion
+description: Suggest an improvement to an existing tool
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool
+      description: Which tool is this suggestion for?
+      options:
+        - General / Whole Site
+        - JSON Formatter
+        - Regex Tester
+        - Base64 Codec
+        - Color Picker
+        - URL Encoder
+        - Hash Generator
+        - JWT Decoder
+        - Text Diff
+        - Markdown Preview
+        - Timestamp Converter
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the feature you'd like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use Case
+      description: How would this feature help your workflow?

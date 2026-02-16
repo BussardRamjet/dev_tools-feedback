@@ -1,0 +1,29 @@
+name: New Tool Request
+description: Suggest a new developer tool to add
+labels: ["new-tool"]
+body:
+  - type: input
+    id: tool-name
+    attributes:
+      label: Tool Name
+      description: What should the tool be called?
+      placeholder: e.g. YAML Formatter
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What should this tool do?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example Input/Output
+      description: Show a sample of what the tool would do.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why It's Useful
+      description: Why would this tool be valuable for developers?
